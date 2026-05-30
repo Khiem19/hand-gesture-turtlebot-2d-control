@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gesture-turtlebot-2d-control"
+version = "0.1.0"
+description = "Hand gesture control over a 2D turtle bot movement demo."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "mediapipe==0.10.21",
+  "numpy<2",
+]
+
+[project.scripts]
+gesture-turtlebot = "gesture_turtlebot.__main__:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
